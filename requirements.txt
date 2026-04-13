@@ -1,0 +1,10 @@
+transformers
+accelerate
+gradio
+yt-dlp
+librosa
+pydub
+ffmpeg-python
+pandas
+noisereduce
+soundfile
